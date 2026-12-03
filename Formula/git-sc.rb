@@ -5,21 +5,21 @@ class GitSc < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/owayo/git-smart-commit/releases/download/v26.12.100/git-sc-aarch64-apple-darwin.tar.gz"
-      sha256 "9b5b110fe2511caf4c58ad17f4514d97777b2bcaf0ab0ba9c7fbff434c3780fd"
+      url "https://github.com/owayo/git-smart-commit/releases/download/v26.12.101/git-sc-aarch64-apple-darwin.tar.gz"
+      sha256 "8c68dcb5b28d946801848e281ee5c1c283e1f4297c72d97b73ddbd738b77a9c8"
     else
-      url "https://github.com/owayo/git-smart-commit/releases/download/v26.12.100/git-sc-x86_64-apple-darwin.tar.gz"
-      sha256 "c79b6b6e22f53c0aa43ea4f8e21daf500f60eb5ca45b6e4a180bcc3d9a4f6d0e"
+      url "https://github.com/owayo/git-smart-commit/releases/download/v26.12.101/git-sc-x86_64-apple-darwin.tar.gz"
+      sha256 "8288df59e9c1df620dbd46625522b56b3eba208e814f09e4796b5fe2017a7548"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/owayo/git-smart-commit/releases/download/v26.12.100/git-sc-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "671454d4d5258f4c51c749709299a963b955b1eed0c302256aafca82bae65d6a"
+      url "https://github.com/owayo/git-smart-commit/releases/download/v26.12.101/git-sc-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9089b0d1b1e07e87d4b892aa302caf753edcf6fbb243acc3cad7eae14921a38c"
     else
-      url "https://github.com/owayo/git-smart-commit/releases/download/v26.12.100/git-sc-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f90b4de2d769b688d3251a40ae969e6713d756499737a0da69c66e2f3c86e614"
+      url "https://github.com/owayo/git-smart-commit/releases/download/v26.12.101/git-sc-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "58302516f8f9e17ddb1296ead2f7ce84253f4cb52c1c88356f5c56c154ebce13"
     end
   end
 
